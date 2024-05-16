@@ -37,13 +37,21 @@ This project includes the following components:
 ## Project Structure
 
 ESP32_TouchGamepad/
+
 ├── include/
+
 │ ├── LGFX_ESP32_esp32-2432s028.hpp
+
 │ └── SHCustomProtocol.h
+
 ├── src/
+
 │ └── main.ino
+
 ├── platformio.ini
+
 └── README.md
+
 
 kotlin
 Copy code
