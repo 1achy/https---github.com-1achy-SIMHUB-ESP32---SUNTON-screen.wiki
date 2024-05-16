@@ -4,7 +4,7 @@ Preparazione dei file BMP: Assicurati di avere i file BMP delle icone salvati ne
 Codice di esempio: Ecco come puoi aggiornare il codice per caricare icone BMP e aggiungere effetti ombra:
 
 
-`#include <LovyanGFX.hpp>
+#include <LovyanGFX.hpp>
 #include <SD.h>
 #include <SPI.h>
 
@@ -233,7 +233,7 @@ uint32_t read32(File &f) {
   ((uint8_t *)&result)[3] = f.read();
   return result;
 }
-`
+
 
 Spiegazione:
 Inizializzazione SD Card: Aggiungiamo l'inizializzazione della scheda SD nella funzione setup.
