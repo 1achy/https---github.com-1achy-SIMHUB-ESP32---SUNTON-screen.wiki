@@ -53,8 +53,6 @@ ESP32_TouchGamepad/
 └── README.md
 
 
-kotlin
-Copy code
 
 ## Setting Up the Project
 
